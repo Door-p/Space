@@ -6,7 +6,7 @@
 int main()
 {
    char data[100];
-   char stuffedData[200];
+   char stuffedData[100];
    int i,j=0;
 
    printf("Enter the Data String: ");
